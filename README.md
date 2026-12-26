@@ -4,6 +4,9 @@
 </p>
 <p align="center">
   <a href="https://www.pixelcaption.com">Website</a> ·
+  <a href="https://www.linkedin.com/company/pixelcaption/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/captionpixel/">Instagram</a> ·
+  <a href="https://www.youtube.com/@pixelcaption">YouTube</a> ·
   <a href="mailto:em.gauravrana@gmail.com">Email</a>
 </p>
 
@@ -19,7 +22,8 @@
 | [technosys_inc](https://github.com/Bloodlycrul/technosys_inc) · [live](https://technosys-inc.vercel.app) | Website for a digital marketing agency | Next.js, TypeScript, Tailwind CSS, Framer Motion |
 | [ecommerce-app](https://github.com/Bloodlycrul/ecommerce-app) | Online store on a headless Wix backend | Next.js, TypeScript, Wix SDK |
 | [myportfolio](https://github.com/Bloodlycrul/myportfolio) | Portfolio site | Next.js, TypeScript, Prisma |
-| [Blogging](https://github.com/Bloodlycrul/Blogging) | Blogging site with its own backend | JavaScript |
+| [Blogging](https://github.com/Bloodlycrul/Blogging) | Blogging site with its own backend and Google sign-in | React, Express, MongoDB, Docker |
+| [FoodApp](https://github.com/Bloodlycrul/FoodApp) | Restaurant listing app with menus and a cart | React, Redux Toolkit, Jest |
 
 ## Tools I use
 
