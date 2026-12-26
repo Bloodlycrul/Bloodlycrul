@@ -15,16 +15,6 @@
 - **[Pixel Caption](https://www.pixelcaption.com)**: product pages, content, SEO, ads and Shopify work for D2C brands, since 2019.
 - Store audits that show a brand what is costing it sales, with evidence for every point.
 
-## Selected projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [technosys_inc](https://github.com/Bloodlycrul/technosys_inc) · [live](https://technosys-inc.vercel.app) | Website for a digital marketing agency | Next.js, TypeScript, Tailwind CSS, Framer Motion |
-| [ecommerce-app](https://github.com/Bloodlycrul/ecommerce-app) | Online store on a headless Wix backend | Next.js, TypeScript, Wix SDK |
-| [myportfolio](https://github.com/Bloodlycrul/myportfolio) | Portfolio site | Next.js, TypeScript, Prisma |
-| [Blogging](https://github.com/Bloodlycrul/Blogging) | Blogging site with its own backend and Google sign-in | React, Express, MongoDB, Docker |
-| [FoodApp](https://github.com/Bloodlycrul/FoodApp) | Restaurant listing app with menus and a cart | React, Redux Toolkit, Jest |
-
 ## Tools I use
 
 **Frontend**
